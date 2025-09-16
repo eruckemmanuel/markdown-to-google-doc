@@ -26,7 +26,7 @@ python markdown_to_google_docs.py
 #### Follow instructions
 
 1. Open the google auth link in browser if it does not open
-2. Copy the final redirect url in browser `(http://localhost:9081/?state=xxxxx)` after google auth (Address won't be found)
+2. Copy the final redirect url in browser `(http://localhost:9081/?state=xxxxx)` after google auth (Address won't be reachable)
 3. Paste the full url in the console prompt and press enter
 4. Open the google doc link that's created to see the final document.
 
