@@ -1,0 +1,14 @@
+# Google API Credentials
+credentials.json
+token.pickle
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+
+# Virtual Environment
+venv/
